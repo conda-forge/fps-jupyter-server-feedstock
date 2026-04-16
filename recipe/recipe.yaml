@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.1.2"
+  version: "0.2.1"
 
 package:
   name: fps-jupyter-server
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-jupyter-server/fps_jupyter_server-${{ version }}.tar.gz
-    sha256: cb83f3b1405c6a9beaee13e4d238dd41bde70eec1998d32792c73eb2ce32e54d
+    sha256: 7fa486316a7ca9ac9632b5d3bd034f5de64d5f19f0f66602c2b749f9b628df12
 
 build:
   noarch: python
@@ -24,9 +24,16 @@ requirements:
     - uv-build
   run:
     - python >=${{ python_min }}
-    - jupyverse-api >=0.14.0,<0.15.0
+    - anyio
+    - fastapi-core
+    - fps
+    - httpx
+    - httpx-ws
+    - jupyverse-api >=0.15.0,<0.16.0
+    - jupyverse-auth >=0.2.0,<0.3.0
     - jupyter_server >=2.17.0,<3.0.0
-    - typing_extensions >=4.15.0
+    - structlog
+    - typing_extensions >=4.15.0,<5.0.0
 
 tests:
   - python:
