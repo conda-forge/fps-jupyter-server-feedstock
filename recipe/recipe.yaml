@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.2"
+  version: "0.2.3"
 
 package:
   name: fps-jupyter-server
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-jupyter-server/fps_jupyter_server-${{ version }}.tar.gz
-    sha256: 4c3a3bccb4a04961702e419556ce1d2692df09d596849d4536097a3ce98c68b3
+    sha256: 0bf1c255430f10597015515d012e8f2eb3cedfd5e3d7c4d685bf2f6a0e42b12b
 
 build:
   noarch: python
